@@ -53,9 +53,8 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1599" height="1200" alt="image" src="https://github.com/user-attachments/assets/52491435-451d-4a9e-af6e-200830756053" />
 
----
 
 ## Precautions
 
@@ -68,3 +67,5 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 ## Result
 
 The characteristics of the H-plane tee were studied.
+
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/e1f729df-9e65-4d16-9e72-bb04710d853d" />
